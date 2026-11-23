@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1f33">
+  <title>16.1 — End Violence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#071827;--navy:#0b2238;--blue:#005c9c;--cyan:#43c6df;--ice:#eef7f8;--paper:#f7faf9;--white:#fff;--orange:#ef6a3a;--green:#36a98c;--line:rgba(7,24,39,.12)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:"Manrope",sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden} a{color:inherit} button,input{font:inherit}.mono{font-family:"DM Mono",monospace}
+    .nav{position:absolute;z-index:20;top:0;left:0;width:100%;display:flex;align-items:center;justify-content:space-between;padding:24px 4.5vw;color:white}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand-mark{width:42px;height:42px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.55);border-radius:50%;font-family:"DM Mono";font-size:11px;letter-spacing:-.5px}.brand-name{font-size:13px;line-height:1.15;font-weight:700;letter-spacing:.12em;text-transform:uppercase}.nav-links{display:flex;align-items:center;gap:28px}.nav-links a{text-decoration:none;font-size:13px;font-weight:700}.nav-links .nav-cta{border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:10px 16px}
+    .hero{position:relative;min-height:720px;height:92vh;max-height:900px;background:linear-gradient(115deg,#08243a 0%,#063d63 58%,#087c9c 100%);color:white;overflow:hidden}.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,20,33,.72) 0%,rgba(3,20,33,.15) 52%,transparent 100%);pointer-events:none}#globe{position:absolute;z-index:1;left:39%;right:4%;top:74px;bottom:74px;width:57%;height:auto;cursor:grab;touch-action:none;transition:filter .25s ease}#globe:hover{filter:brightness(1.12)}#globe:active{cursor:grabbing}.hero-copy{position:relative;z-index:5;height:100%;display:flex;flex-direction:column;justify-content:center;width:48%;max-width:650px;padding-left:8vw}.eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:18px;font-family:"DM Mono";font-size:12px;letter-spacing:.14em;text-transform:uppercase}.eyebrow::before{content:"";width:34px;height:2px;background:var(--cyan)}.hero h1{margin:0;max-width:620px;font-size:clamp(56px,7vw,104px);line-height:.88;letter-spacing:-.065em}            .hero h1 .strike-word{position:relative;display:block;width:max-content;max-width:100%;color:#67d6e9;font-style:normal;min-height:1em}.hero h1 .strike-word>span{display:block}.hero h1 .strike-line{position:absolute;z-index:3;left:-3%;top:51%;width:0;height:.075em;background:#ef6a3a;box-shadow:0 0 8px rgba(239,106,58,.45);transform:rotate(-1deg);transform-origin:left center}.hero h1 .strike-word.struck .strike-line{width:106%;transition:width .75s cubic-bezier(.65,0,.35,1)}.hero h1 .strike-word.struck #strikeText{text-decoration:line-through;text-decoration-color:#ef6a3a;text-decoration-thickness:.075em}    .hero h1 .strike-word.replacing{animation:phraseReplace .35s ease both}@keyframes phraseReplace{0%{opacity:.15;transform:translateY(5px)}100%{opacity:1;transform:translateY(0)}}    .hero h1 .strike-word.struck #strikeText{opacity:.58;text-decoration:line-through;text-decoration-color:#ef6a3a;text-decoration-thickness:.11em;transition:opacity .15s ease}.hero h1 .strike-word.struck .strike-line{height:.11em}.hero-lede{max-width:540px;margin:22px 0 12px;color:rgba(255,255,255,.88);font-size:clamp(16px,1.35vw,19px);line-height:1.55}.hero-detail{max-width:540px;margin:0 0 22px;color:rgba(255,255,255,.62);font-size:12px;line-height:1.65}.hero-actions{display:flex;gap:12px}.btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 20px;border-radius:4px;border:1px solid transparent;text-decoration:none;font-size:13px;font-weight:800}.btn-primary{background:var(--orange);color:white}.btn-secondary{border-color:rgba(255,255,255,.48);color:white}.globe-card{position:absolute;z-index:7;right:4.5vw;bottom:28px;width:230px;padding:14px 16px;background:rgba(5,30,48,.82);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(12px);pointer-events:none;transition:transform .25s ease,border-color .25s ease}.globe-card:hover{border-color:rgba(113,216,230,.5)}.globe-card .mono{display:block;color:#79deeb;font-size:10px;letter-spacing:.12em;text-transform:uppercase}.globe-card strong{display:block;margin:7px 0 4px;font-size:16px}.globe-card p{margin:0;color:rgba(255,255,255,.68);font-size:11px;line-height:1.45}.globe-hint{position:absolute;z-index:7;right:4.5vw;top:82px;display:flex;align-items:center;gap:8px;font-family:"DM Mono";font-size:9px;letter-spacing:.08em;color:rgba(255,255,255,.72)}.globe-hint::before{content:"↔";width:24px;height:24px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.35);border-radius:50%;font-size:12px;animation:nudge 1.8s ease-in-out infinite}@keyframes nudge{50%{transform:translateX(5px)}}
+    .hero-copy::before{content:"";position:absolute;left:calc(8vw - 18px);top:24%;bottom:24%;width:1px;background:linear-gradient(transparent,rgba(113,216,230,.55),transparent)}
+    .hero-side-copy{position:absolute;z-index:8;right:3.5vw;top:44%;width:205px;padding:16px 14px 16px 18px;border-left:1px solid rgba(113,216,230,.55);border-top:1px solid rgba(255,255,255,.12);background:rgba(5,30,48,.58);backdrop-filter:blur(8px);transform:translateY(-50%);pointer-events:none}.hero-side-copy .mono{display:block;margin-bottom:8px;color:#79deeb;font-size:9px;letter-spacing:.12em;text-transform:uppercase}.hero-side-copy p{margin:0;color:rgba(255,255,255,.82);font-size:11px;line-height:1.6}
+    .source-strip{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;margin:-24px 0 28px;padding:14px 16px;border:1px solid var(--line);background:#edf5f6}.source-strip strong{font-family:"DM Mono";font-size:9px;text-transform:uppercase;letter-spacing:.1em;color:var(--blue)}.source-links{display:flex;flex-wrap:wrap;gap:10px 20px}.source-links a{font-size:11px;font-weight:700;text-decoration-thickness:1px;text-underline-offset:3px}.target-note{max-width:760px;margin:-20px 0 40px;padding:22px 24px;border-left:3px solid var(--orange);background:#eef5f6;line-height:1.7;font-size:14px}.target-note strong{color:var(--blue)}
+    .section{padding:110px 8vw}.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:48px}.section-kicker{color:var(--blue);font-family:"DM Mono";font-size:11px;letter-spacing:.14em;text-transform:uppercase}.section h2{max-width:760px;margin:12px 0 0;font-size:clamp(38px,5vw,68px);line-height:1;letter-spacing:-.05em}.section-intro{max-width:420px;margin:0 0 6px;color:#53636d;line-height:1.7}.data-grid{display:grid;grid-template-columns:1.6fr .75fr;gap:18px}.panel{border:1px solid var(--line);background:white}.chart-panel{min-height:480px;padding:28px}.panel-head{display:flex;justify-content:space-between;align-items:flex-start}.panel-title{margin:0;font-size:15px}.source{color:#71808a;font-family:"DM Mono";font-size:9px;letter-spacing:.08em;text-transform:uppercase}.year-control{display:flex;align-items:center;gap:10px}.year-control button{width:34px;height:34px;border:1px solid var(--line);background:white;border-radius:50%;cursor:pointer}.chart-wrap{position:relative;height:350px;margin-top:18px}#trendChart{width:100%;height:100%}.chart-tooltip{position:absolute;display:none;z-index:5;pointer-events:none;padding:9px 11px;background:var(--ink);color:white;border-radius:3px;font-family:"DM Mono";font-size:10px}.metric-panel{display:grid;grid-template-rows:1fr 1fr 1fr}.metric{padding:26px 28px;border-bottom:1px solid var(--line)}.metric:last-child{border-bottom:0}.metric-label{color:#71808a;font-size:12px}.metric-value{margin:12px 0 6px;font-family:"DM Mono";font-size:36px;letter-spacing:-.04em}.metric-note{font-size:11px;color:#71808a}.metric-note.up{color:var(--orange)}
+    .stories{background:#08243a;color:white}.stories .section-kicker{color:#68d3e5}.stories .section-intro{color:rgba(255,255,255,.65)}.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.story-card{min-height:390px;position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.12);background:#0e3450}.story-card:nth-child(2){background:#153d55}.story-card:nth-child(3){background:#244f66}.story-card.active{border-color:#71d8e6;box-shadow:0 0 0 1px rgba(113,216,230,.45)}.story-card{cursor:pointer}.story-card:focus-visible{outline:3px solid #71d8e6;outline-offset:4px}.story-visual{height:190px;position:relative;overflow:hidden}.story-visual svg{width:100%;height:100%}.story-body{padding:24px}.story-index{font-family:"DM Mono";font-size:10px;color:#71d8e6}.story-card h3{margin:12px 0 10px;font-size:21px}.story-card p{margin:0;color:rgba(255,255,255,.68);font-size:13px;line-height:1.65}.story-stat{display:block;margin-top:18px;color:#ffae91;font-family:"DM Mono";font-size:28px}.story-stat small{display:block;margin-top:5px;color:rgba(255,255,255,.55);font-family:"Manrope";font-size:10px}.evidence-detail{display:grid;grid-template-columns:.7fr 1.3fr;gap:18px;margin-top:18px;border:1px solid rgba(255,255,255,.12);background:rgba(2,18,31,.38)}.evidence-detail-main{padding:28px;border-right:1px solid rgba(255,255,255,.12)}.evidence-detail-main .mono{color:#71d8e6;font-size:9px;text-transform:uppercase;letter-spacing:.1em}.evidence-detail-main h3{margin:10px 0 8px;font-size:24px}.evidence-detail-main p{margin:0;color:rgba(255,255,255,.68);font-size:13px;line-height:1.7}.evidence-bars{display:grid;align-content:center;padding:22px 28px}.evidence-bar{display:grid;grid-template-columns:180px 1fr 52px;align-items:center;gap:12px;margin:8px 0;font-size:11px}.bar-track{height:8px;background:rgba(255,255,255,.11);overflow:hidden}.bar-fill{height:100%;background:#71d8e6;transition:width .55s ease}.evidence-source{margin-top:14px;font-size:10px;color:rgba(255,255,255,.55)}.evidence-source a{color:#b9edf4;text-decoration-thickness:1px;text-underline-offset:3px}
+    .action{background:var(--ice)}.action-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}.action-copy h2{font-size:clamp(44px,5.5vw,78px)}.action-copy p{max-width:480px;color:#53636d;line-height:1.75}.action-list{border-top:1px solid var(--line)}.action-item{display:grid;grid-template-columns:44px 1fr auto;align-items:center;min-height:92px;border-bottom:1px solid var(--line);text-decoration:none}.action-item .number{font-family:"DM Mono";color:var(--blue);font-size:11px}.action-item strong{font-size:17px}.action-item .arrow{width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%}
+    footer{display:grid;grid-template-columns:1fr auto;gap:30px;padding:48px 8vw;background:var(--ink);color:white}footer p{margin:8px 0 0;color:rgba(255,255,255,.55);max-width:650px;font-size:11px;line-height:1.7}.footer-links{display:flex;gap:18px}.footer-links a{color:rgba(255,255,255,.75);font-size:12px;text-decoration:none}.api-status{position:fixed;z-index:30;right:18px;bottom:18px;display:flex;align-items:center;gap:8px;padding:9px 11px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);font-family:"DM Mono";font-size:9px;color:#60707a}.status-dot{width:7px;height:7px;border-radius:50%;background:var(--green)}
+    @media(max-width:900px){.nav-links a:not(.nav-cta){display:none}.hero{height:760px}#globe{left:12%;right:-20%;top:115px;bottom:220px;width:108%;height:auto}.hero-copy{width:92%;padding:110px 6vw 0;justify-content:flex-start}.hero h1{font-size:clamp(54px,16vw,84px)}.hero-lede{max-width:430px}.globe-card{left:6vw;right:auto;bottom:24px;width:210px}.globe-hint{display:none}.section{padding:78px 6vw}.section-head{display:block}.section-intro{margin-top:20px}.target-note{margin-top:-8px}.source-strip{grid-template-columns:1fr}.data-grid,.action-grid{grid-template-columns:1fr}.story-grid{grid-template-columns:1fr}.story-card{min-height:330px}.story-visual{height:150px}.evidence-detail{grid-template-columns:1fr}.evidence-detail-main{border-right:0;border-bottom:1px solid rgba(255,255,255,.12)}.action-grid{gap:30px}}@media(max-width:560px){.nav{padding:18px 5vw}.brand-name{display:none}.hero-actions{flex-direction:column;align-items:flex-start}.data-grid{gap:10px}.chart-panel{min-height:430px;padding:18px}.evidence-bar{grid-template-columns:120px 1fr 42px}.action-grid{gap:30px}footer{grid-template-columns:1fr}}
+    @media(max-width:900px){.hero-copy::before,.hero-side-copy{display:none}}
+  </style>
+</head>
+<body>
+  <nav class="nav" aria-label="Primary navigation">
+    <a class="brand" href="#top" aria-label="End Violence home"><span class="brand-mark">16.1</span><span class="brand-name">Global goals<br>for humanity</span></a>
+    <div class="nav-links"><a href="#evidence">Evidence</a><a href="#stories">The issue</a><a href="#action" class="nav-cta">Take action</a></div>
+  </nav>
+  <header class="hero" id="top">
+    <div id="globe" role="img" aria-label="Interactive globe showing types of violence. Drag to rotate and select an indicator point."></div>
+    <div class="globe-hint">DRAG TO ROTATE · SELECT A POINT</div>
+    <div class="hero-copy">
+      <div class="eyebrow">SDG 16 · Target 16.1</div>
+      <h1>End <span class="strike-word" id="strikeWord" aria-live="polite"><span id="strikeText">violence.</span><i class="strike-line" aria-hidden="true"></i></span></h1>
+      <p class="hero-lede">Significantly reduce every form of violence — in conflict, on the street, and behind closed doors.</p>
+      <p class="hero-detail">Target 16.1 covers lethal and non-lethal harm: intentional homicide, conflict-related deaths, intimate partner violence, child abuse, trafficking and fear of violence. It demands prevention, protection and credible public data.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#evidence">Explore the data <span>↓</span></a><a class="btn btn-secondary" href="#action">How change happens</a></div>
+    </div>
+    <aside class="hero-side-copy" aria-label="About the global view">
+      <span class="mono">The global view</span>
+      <p>Every point represents a country-level form of violence. Drag the globe to explore.</p>
+    </aside>
+    <aside class="globe-card" id="globeCard" aria-live="polite"><span class="mono">Afghanistan · 33.94°N, 67.71°E</span><strong>Conflict-related death</strong><p>Fatal armed events and civilian harm.</p></aside>
+  </header>
+  <main>
+    <section class="section" id="evidence">
+      <div class="section-head"><div><div class="section-kicker">01 / The evidence</div><h2>A global crisis,<br>measured locally.</h2></div><p class="section-intro">Intentional homicide is only one part of the violence crisis. Many experiences are underreported or hidden entirely.</p></div>
+      <div class="target-note"><strong>What Target 16.1 requires:</strong> a sustained reduction in deaths and violence of all kinds, disaggregated by sex, age and location. It includes official homicide records, conflict statistics, violence against children and women, and whether people feel safe outside their homes.</div>
+      <div class="source-strip"><strong>Live data sources</strong><div class="source-links"><a href="https://unstats.un.org/sdgs/dataportal" target="_blank" rel="noopener">UN SDG Data Portal · 16.1 indicators</a><a href="https://api.worldbank.org/" target="_blank" rel="noopener">World Bank Open Data · VC.IHR.PSRC.P5</a><a href="https://acleddata.com/" target="_blank" rel="noopener">ACLED · armed violence events</a></div></div>
+      <div class="data-grid">
+        <article class="panel chart-panel">
+          <div class="panel-head"><div><h3 class="panel-title">Intentional homicides, global estimate</h3><div class="source">World Bank · intentional homicides per 100k</div></div><div class="year-control"><button id="prevYear" aria-label="Previous year">←</button><span id="activeYear" class="mono">2022</span><button id="nextYear" aria-label="Next year">→</button></div></div>
+          <div class="chart-wrap"><canvas id="trendChart"></canvas><div class="chart-tooltip" id="chartTooltip"></div></div>
+        </article>
+        <aside class="panel metric-panel">
+          <div class="metric"><div class="metric-label">Global homicide rate</div><div class="metric-value" id="homicideMetric">5.8</div><div class="metric-note">per 100,000 people</div></div>
+          <div class="metric"><div class="metric-label">Data series</div><div class="metric-value" id="countryCount">—</div><div class="metric-note">countries & territories</div></div>
+          <div class="metric"><div class="metric-label">Latest trend</div><div class="metric-value" id="trendMetric">Live</div><div class="metric-note up" id="trendNote">API status loading</div></div>
+        </aside>
+      </div>
+    </section>
+    <section class="section stories" id="stories">
+      <div class="section-head"><div><div class="section-kicker">02 / Hidden & ignored violence</div><h2>Many victims never<br>appear in a statistic.</h2></div><p class="section-intro">Violence is often least visible closest to home. Stigma, fear and weak reporting systems keep domestic, sexual and childhood violence out of official totals.</p></div>
+      <div class="story-grid">
+        <article class="story-card active" tabindex="0" role="button" aria-pressed="true" data-story="partners">
+          <div class="story-visual"><svg viewBox="0 0 400 190" role="img" aria-label="Domestic violence shield"><g fill="none" stroke="#67d6e9" opacity=".28"><path d="M200 28L255 48V92C255 130 229 158 200 170C171 158 145 130 145 92V48Z"/><circle cx="200" cy="95" r="27"/></g><g fill="#ef6a3a"><circle cx="200" cy="95" r="7"/><circle cx="200" cy="95" r="16" fill="none" stroke="#ef6a3a" stroke-width="2" opacity=".5"/></g></svg></div>
+          <div class="story-body"><div class="story-index">16.1.3 · At home</div><h3>Intimate partner violence</h3><p>A woman's partner should be a source of safety, yet violence by an intimate partner remains widespread across every region.</p><span class="story-stat">840M<small>WOMEN & GIRLS EXPERIENCE LIFETIME VIOLENCE</small></span></div>
+        </article>
+        <article class="story-card" tabindex="0" role="button" aria-pressed="false" data-story="children">
+          <div class="story-visual"><svg viewBox="0 0 400 190" role="img" aria-label="Child protection"><g fill="#67d6e9" opacity=".18"><circle cx="200" cy="78" r="26"/><path d="M155 170C155 118 173 103 200 103C227 103 245 118 245 170Z"/></g><g fill="#ef6a3a"><circle cx="200" cy="78" r="5"/><path d="M180 170V126M220 170V126" stroke="#ef6a3a" stroke-width="4"/></g></svg></div>
+          <div class="story-body"><div class="story-index">16.2.1 · Childhood</div><h3>Violent discipline</h3><p>Violence is often normalised as discipline. Children can experience fear and harm in the place meant to protect them.</p><span class="story-stat">400M<small>CHILDREN UNDER 5 FACE REGULAR VIOLENT DISCIPLINE</small></span></div>
+        </article>
+        <article class="story-card" tabindex="0" role="button" aria-pressed="false" data-story="slavery">
+          <div class="story-visual"><svg viewBox="0 0 400 190" role="img" aria-label="Modern slavery"><g fill="none" stroke="#67d6e9" opacity=".28"><circle cx="200" cy="68" r="24"/><path d="M158 166V118C158 96 177 88 200 88C223 88 242 96 242 118V166"/><path d="M180 110V166M220 110V166"/></g><g fill="#ef6a3a"><circle cx="200" cy="68" r="5"/><rect x="177" y="112" width="46" height="7" rx="3"/></g></svg></div>
+          <div class="story-body"><div class="story-index">16.2.2 · Exploitation</div><h3>Forced labour & marriage</h3><p>Coercion, deception and abuse of power leave people unable to refuse or leave exploitative situations.</p><span class="story-stat">50M<small>PEOPLE LIVING IN MODERN SLAVERY</small></span></div>
+        </article>
+      </div>
+      <div class="evidence-detail" id="evidenceDetail" aria-live="polite">
+        <div class="evidence-detail-main"><span class="mono">Selected evidence · 2023 UN estimate</span><h3>Nearly 1 in 3 women face partner or sexual violence</h3><p>Across a lifetime, an estimated 840 million women have experienced physical or sexual intimate-partner violence or non-partner sexual violence. Stigma and fear mean these estimates still undercount the problem.</p></div>
+        <div class="evidence-bars">
+          <div class="evidence-bar"><span>Lifetime exposure</span><div class="bar-track"><div class="bar-fill" style="width:33%"></div></div><strong>840M</strong></div>
+          <div class="evidence-bar"><span>Past-year exposure</span><div class="bar-track"><div class="bar-fill" style="width:12.5%"></div></div><strong>316M</strong></div>
+          <div class="evidence-source">Source: <a href="https://www.who.int/publications/i/item/9789240022256" target="_blank" rel="noopener">WHO/UN Violence Against Women Prevalence Estimates, 2023</a></div>
+        </div>
+      </div>
+    </section>
+    <section class="section action" id="action"><div class="action-grid"><div class="action-copy"><div class="section-kicker">03 / Take action</div><h2>Safety starts with action.</h2><p>Reducing violence requires prevention, evidence and institutions that protect people — especially children and communities facing the highest risk.</p></div><div class="action-list"><a class="action-item" href="https://www.un.org/sustainabledevelopment/peace-justice/" target="_blank" rel="noopener"><span class="number">01</span><strong>Learn about UN SDG 16</strong><span class="arrow">↗</span></a><a class="action-item" href="https://unstats.un.org/sdgs/dataportal" target="_blank" rel="noopener"><span class="number">02</span><strong>Explore the UN data portal</strong><span class="arrow">↗</span></a><a class="action-item" href="https://acleddata.com/" target="_blank" rel="noopener"><span class="number">03</span><strong>Track armed conflict with ACLED</strong><span class="arrow">↗</span></a></div></div></section>
+  </main>
+  <footer><div><div class="brand-mark">16.1</div><p>Data-led storytelling for SDG 16: Peace, Justice and Strong Institutions. Sources include the UN SDG API / SDMX feeds, World Bank Open Data and ACLED.</p></div><div class="footer-links"><a href="https://unstats.un.org/sdgs/" target="_blank" rel="noopener">UN SDG</a><a href="https://data.worldbank.org/" target="_blank" rel="noopener">World Bank</a><a href="https://acleddata.com/" target="_blank" rel="noopener">ACLED</a></div></footer>
+  <div class="api-status" id="apiStatus"><span class="status-dot"></span><span id="statusText">Connecting to data</span></div>
+  <script type="module">
+    import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js";
+    import {feature as topojsonFeature} from "https://esm.sh/topojson-client@3.1.0";
+    const globe=document.getElementById("globe"),scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(38,1,.1,100);camera.position.set(0,0,7);
+    const renderer=new THREE.WebGLRenderer({alpha:true,antialias:true});renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));globe.appendChild(renderer.domElement);
+    const group=new THREE.Group();scene.add(group);
+    const sphere=new THREE.Mesh(new THREE.SphereGeometry(2.05,64,48),new THREE.MeshPhongMaterial({color:0x0b5477,transparent:true,opacity:.48,shininess:70,side:THREE.DoubleSide}));group.add(sphere);
+    const dotPositions=[];for(let i=0;i<1450;i++){const phi=Math.acos(1-2*(i+.5)/1450),theta=Math.PI*(1+Math.sqrt(5))*i,r=2.08;dotPositions.push(r*Math.sin(phi)*Math.cos(theta),r*Math.cos(phi),r*Math.sin(phi)*Math.sin(theta))}
+    const dotGeometry=new THREE.BufferGeometry();dotGeometry.setAttribute("position",new THREE.Float32BufferAttribute(dotPositions,3));group.add(new THREE.Points(dotGeometry,new THREE.PointsMaterial({color:0x74d9e7,size:.018,transparent:true,opacity:.8})));
+    const indicators=[
+      {title:"Domestic violence",text:"Underreported intimate-partner harm.",country:"Colombia",code:"COL"},
+      {title:"Conflict-related death",text:"Fatal armed events and civilian harm.",country:"Afghanistan",code:"AFG"},
+      {title:"Childhood violence",text:"Abuse and harmful discipline remain underreported.",country:"Nigeria",code:"NGA"},
+      {title:"Fear of violence",text:"Harassment and insecurity shape daily movement.",country:"South Africa",code:"ZAF"},
+      {title:"Intentional homicide",text:"Fatal interpersonal violence in public records.",country:"Brazil",code:"BRA"}
+    ];
+    const hotspots=[];
+    const fallbackLocations={
+      COL:[4.57,-74.29],AFG:[33.94,67.71],NGA:[9.08,8.68],ZAF:[-30.56,22.93],BRA:[-14.24,-51.93]
+    };
+    const latLonToVector=(lat,lon,r=2.12)=>{
+      const phi=(90-lat)*Math.PI/180,theta=(lon+180)*Math.PI/180;
+      return new THREE.Vector3(-r*Math.sin(phi)*Math.cos(theta),r*Math.cos(phi),r*Math.sin(phi)*Math.sin(theta));
+    };
+    function placeIndicators(locations){
+      indicators.forEach((item,i)=>{
+        const apiLocation=locations[item.code];
+        const location=apiLocation && apiLocation.lat!=null
+          ? [apiLocation.lat,apiLocation.lon]
+          : (fallbackLocations[item.code]||[0,0]);
+        const position=latLonToVector(location[0],location[1]);
+        const hotspot=new THREE.Mesh(new THREE.SphereGeometry(i===1?.09:.055,16,16),new THREE.MeshBasicMaterial({color:i===1?0xef6a3a:0xffa16f}));
+        hotspot.position.copy(position);hotspot.userData={...item,country:item.country,location,apiLocation};hotspots.push(hotspot);group.add(hotspot);
+      });
+    }
+    placeIndicators({});
+
+    const countryOutlineFallback={
+      COL:[[-79,-4],[-75,-4],[-67,-1],[-66,-2],[-69,-5],[-72,-10],[-77,-8],[-79,-4]],
+      AFG:[[60,29],[67,29],[74,32],[74,37],[71,38],[69,36],[62,36],[60,33],[60,29]],
+      NGA:[[2,6],[8,6],[14,11],[14,13],[8,14],[3,12],[2,6]],
+      ZAF:[[17,-29],[20,-34],[27,-34],[31,-29],[32,-25],[29,-22],[23,-22],[18,-27],[17,-29]],
+      BRA:[[-74,-8],[-70,-10],[-67,-14],[-58,-15],[-50,-20],[-44,-23],[-40,-18],[-35,-6],[-44,2],[-51,5],[-60,5],[-67,2],[-73,-2],[-74,-8]]
+    };
+    function drawCountryOutlines(){
+      Object.values(countryOutlineFallback).forEach((ring,ringIndex)=>{
+        const points=ring.map(([lon,lat])=>latLonToVector(lat,lon,2.08));
+        const geometry=new THREE.BufferGeometry().setFromPoints(points);
+        const material=new THREE.LineBasicMaterial({
+          color:ringIndex===0?0x67d6e9:0x67d6e9,
+          transparent:true,
+          opacity:.78
+        });
+        group.add(new THREE.Line(geometry,material));
+      });
+    }
+    drawCountryOutlines();
+
+    async function loadGlobeData(){
+      try{
+        const [countryResponse,worldBankResponse,topologyResponse]=await Promise.all([
+          fetch("https://api.worldbank.org/v2/country/COL;AFG;NGA;ZAF;BRA?format=json"),
+          fetch("https://api.worldbank.org/v2/country/COL;AFG;NGA;ZAF;BRA/indicator/VC.IHR.PSRC.P5?format=json&per_page=100&date=2015:2024"),
+          fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json")
+        ]);
+        const locations={};
+        if(countryResponse.ok){
+          const countries=await countryResponse.json();
+          if(Array.isArray(countries)&&Array.isArray(countries[1])){
+            const iso3ByIso2={CO:"COL",AF:"AFG",NG:"NGA",ZA:"ZAF",BR:"BRA"};
+            countries[1].forEach(country=>{
+              const lat=Number(country.latitude),lon=Number(country.longitude);
+              const code=iso3ByIso2[country.iso2Code]||country.id;
+              locations[code]={lat:lat,lon:lon,name:country.name,capital:country.capitalCity};
+            });
+          }
+        }
+        if(worldBankResponse.ok){
+          const worldBank=await worldBankResponse.json();
+          if(Array.isArray(worldBank)&&Array.isArray(worldBank[1])){
+            worldBank[1].filter(row=>row.value!==null).forEach(row=>{
+              const code=row.countryiso3code;
+              if(locations[code])locations[code].homicide=row.value;
+              else locations[code]={homicide:row.value};
+            });
+          }
+        }
+        hotspots.forEach(hotspot=>group.remove(hotspot));
+        hotspots.length=0;
+        placeIndicators(locations);
+
+        if(topologyResponse.ok){
+          const topology=await topologyResponse.json();
+          const countries=topojsonFeature(topology,topology.objects.countries);
+          const outlineMaterial=new THREE.LineBasicMaterial({color:0x67d6e9,transparent:true,opacity:.48});
+          const selectedCountryIds=["004","170","566","710","076"];
+          const drawRing=ring=>{
+            const points=ring.map(([lon,lat])=>latLonToVector(lat,lon,2.075));
+            const geometry=new THREE.BufferGeometry().setFromPoints(points);
+            group.add(new THREE.Line(geometry,outlineMaterial));
+          };
+          countries.features.forEach(country=>{
+            const geometry=country.geometry;
+            if(!geometry)return;
+            const ringMaterial=selectedCountryIds.includes(String(country.id).padStart(3,"0"))
+              ? new THREE.LineBasicMaterial({color:0xef9b78,transparent:true,opacity:.95})
+              : outlineMaterial;
+            const drawHighlightedRing=ring=>{
+              const points=ring.map(([lon,lat])=>latLonToVector(lat,lon,2.082));
+              const geometry=new THREE.BufferGeometry().setFromPoints(points);
+              group.add(new THREE.Line(geometry,ringMaterial));
+            };
+            if(geometry.type==="Polygon")geometry.coordinates.forEach(drawHighlightedRing);
+            if(geometry.type==="MultiPolygon")geometry.coordinates.forEach(polygon=>polygon.forEach(drawHighlightedRing));
+          });
+        }
+      }catch(error){
+        console.warn("Globe API data unavailable; using representative locations.",error);
+      }
+    }
+    scene.add(new THREE.AmbientLight(0x9dcfe4,1.4));const key=new THREE.DirectionalLight(0xffffff,2.2);key.position.set(4,5,5);scene.add(key);
+    let pointerX=0,pointerY=0,dragging=false,previousX=0,previousY=0,autoRotate=true;
+    globe.addEventListener("pointerdown",e=>{dragging=true;autoRotate=false;previousX=e.clientX;previousY=e.clientY;globe.setPointerCapture(e.pointerId)});
+    globe.addEventListener("pointermove",e=>{
+      const rect=globe.getBoundingClientRect(),x=((e.clientX-rect.left)/rect.width)*2-1,y=-(((e.clientY-rect.top)/rect.height)*2-1);
+      pointerX=x*.12;pointerY=y*.08;
+      if(dragging){group.rotation.y+=(e.clientX-previousX)*.008;group.rotation.x+=(e.clientY-previousY)*.006;previousX=e.clientX;previousY=e.clientY}
+      mouse.x=x;mouse.y=y;
+      raycaster.setFromCamera(mouse,camera);
+      const hovered=raycaster.intersectObjects(hotspots,false)[0];
+      hotspots.forEach(hotspot=>hotspot.scale.setScalar(hotspot===hovered?.object?1.35:1));
+      globe.style.cursor=hovered?"pointer":"grab";
+    });
+    globe.addEventListener("pointerup",()=>{dragging=false});
+    globe.addEventListener("pointerleave",()=>{if(!dragging){pointerX=0;pointerY=0}});
+    globe.addEventListener("dblclick",()=>{autoRotate=!autoRotate});
+    const raycaster=new THREE.Raycaster(),mouse=new THREE.Vector2();
+    globe.addEventListener("click",e=>{
+      const rect=globe.getBoundingClientRect();mouse.x=((e.clientX-rect.left)/rect.width)*2-1;mouse.y=-((e.clientY-rect.top)/rect.height)*2+1;
+      raycaster.setFromCamera(mouse,camera);const hit=raycaster.intersectObjects(hotspots,false)[0];
+      if(hit){
+        const item=hit.object.userData,card=document.getElementById("globeCard");
+        const lat=`${Math.abs(item.location[0]).toFixed(2)}°${item.location[0]>=0?"N":"S"}`;
+        const lon=`${Math.abs(item.location[1]).toFixed(2)}°${item.location[1]>=0?"E":"W"}`;
+        const homicide=item.apiLocation?.homicide!=null?` · ${Number(item.apiLocation.homicide).toFixed(1)} homicides/100k`:"";
+        const capital=item.apiLocation?.capital?` · ${item.apiLocation.capital}`:"";
+        card.innerHTML=`<span class="mono">${item.country}${capital} · ${lat}, ${lon}${homicide}</span><strong>${item.title}</strong><p>${item.text}</p>`;
+        hit.object.scale.setScalar(1.8);
+        setTimeout(()=>hit.object.scale.setScalar(1),700);
+      }
+    });
+    function resizeGlobe(){const rect=globe.getBoundingClientRect();renderer.setSize(rect.width,rect.height,false);camera.aspect=rect.width/rect.height;camera.updateProjectionMatrix()}function animateGlobe(){const time=performance.now()*0.001;requestAnimationFrame(animateGlobe);if(autoRotate&&!dragging)group.rotation.y+=.0022;group.rotation.x+=(pointerY-group.rotation.x)*.018;group.rotation.y+=(pointerX*.004);hotspots.forEach((hotspot,i)=>{const base=hotspot.scale.x>1.2?1.35:1;const pulse=1+Math.sin(time*2+i)*.10;hotspot.scale.setScalar(base*pulse)});dotGeometry.attributes.position.needsUpdate=true;renderer.render(scene,camera)}resizeGlobe();animateGlobe();loadGlobeData();window.addEventListener("resize",resizeGlobe);
+    let trend=[[2015,6.1],[2016,6],[2017,5.9],[2018,5.9],[2019,5.8],[2020,5.7],[2021,5.8],[2022,5.8],[2023,5.7],[2024,5.7]],activeIndex=trend.length-1;
+    async function fetchWorldBank(){for(const url of["https://api.worldbank.org/v2/country/all/indicator/VC.IHR.PSRC.P5?format=json&per_page=1000&date=2015:2024","https://api.worldbank.org/v2/country/WLD/indicator/VC.IHR.PSRC.P5?format=json&per_page=100&date=2015:2024"]){try{const response=await fetch(url);if(!response.ok)continue;const data=await response.json();if(!Array.isArray(data)||!Array.isArray(data[1]))continue;const rows=data[1].filter(row=>row.value!==null);if(!rows.length)continue;if(url.includes("/country/WLD/")){const grouped=new Map();rows.forEach(row=>grouped.set(Number(row.date),row.value));if(grouped.size>=3)trend=[...grouped.entries()].sort((a,b)=>a[0]-b[0]).map(([year,value])=>[year,Number(value)])}else{const grouped=new Map();rows.forEach(row=>{if(!grouped.has(row.date))grouped.set(row.date,[]);grouped.get(row.date).push(row.value)});const averages=[...grouped.entries()].map(([year,values])=>[Number(year),values.reduce((sum,value)=>sum+value,0)/values.length]).sort((a,b)=>a[0]-b[0]);if(averages.length>=3)trend=averages;document.getElementById("countryCount").textContent=new Set(rows.map(row=>row.countryiso3code)).size}}catch(error){}}}
+    async function fetchUN(){try{const response=await fetch("https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.1.1");if(!response.ok)throw new Error("UN API unavailable");const data=await response.json();if(data?.totalElements)document.getElementById("statusText").textContent="UN + World Bank live"}catch(error){document.getElementById("statusText").textContent="World Bank + UN SDMX"}}
+    async function fetchACLED(){try{const response=await fetch("https://api.acleddata.com/acled/read",{method:"HEAD"});if(response.ok)document.getElementById("statusText").textContent="UN · World Bank · ACLED"}catch(error){}}
+    const canvas=document.getElementById("trendChart"),ctx=canvas.getContext("2d"),tooltip=document.getElementById("chartTooltip");
+    function drawChart(){const rect=canvas.getBoundingClientRect(),dpr=window.devicePixelRatio||1;canvas.width=rect.width*dpr;canvas.height=rect.height*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);const w=rect.width,h=rect.height,pad={left:48,right:18,top:18,bottom:38},plotW=w-pad.left-pad.right,plotH=h-pad.top-pad.bottom,values=trend.map(d=>d[1]),minV=Math.floor(Math.min(...values)-1),maxV=Math.ceil(Math.max(...values)+1);ctx.clearRect(0,0,w,h);ctx.strokeStyle="rgba(7,24,39,.10)";ctx.fillStyle="#71808a";ctx.font="10px DM Mono";ctx.textAlign="right";for(let i=0;i<=4;i++){const y=pad.top+plotH*i/4,value=maxV-(maxV-minV)*i/4;ctx.beginPath();ctx.moveTo(pad.left,y);ctx.lineTo(w-pad.right,y);ctx.stroke();ctx.fillText(value.toFixed(1),pad.left-10,y+3)}ctx.textAlign="center";trend.forEach((d,i)=>{const x=pad.left+plotW*i/(trend.length-1);ctx.fillText(d[0],x,h-12)});const points=trend.map((d,i)=>({x:pad.left+plotW*i/(trend.length-1),y:pad.top+plotH*(maxV-d[1])/(maxV-minV)}));const gradient=ctx.createLinearGradient(0,pad.top,0,h-pad.bottom);gradient.addColorStop(0,"rgba(0,92,156,.22)");gradient.addColorStop(1,"rgba(0,92,156,0)");ctx.beginPath();ctx.moveTo(points[0].x,h-pad.bottom);points.forEach(p=>ctx.lineTo(p.x,p.y));ctx.lineTo(points.at(-1).x,h-pad.bottom);ctx.closePath();ctx.fillStyle=gradient;ctx.fill();ctx.beginPath();points.forEach((p,i)=>i?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y));ctx.strokeStyle="#005c9c";ctx.lineWidth=3;ctx.stroke();points.forEach((p,i)=>{ctx.beginPath();ctx.arc(p.x,p.y,i===activeIndex?6:3,0,Math.PI*2);ctx.fillStyle=i===activeIndex?"#ef6a3a":"#fff";ctx.fill();ctx.strokeStyle=i===activeIndex?"#fff":"#005c9c";ctx.lineWidth=2;ctx.stroke()});canvas._points=points}
+    canvas.addEventListener("mousemove",e=>{if(!canvas._points)return;const rect=canvas.getBoundingClientRect(),mouseX=e.clientX-rect.left;let closest=0;canvas._points.forEach((p,i)=>{if(Math.abs(p.x-mouseX)<Math.abs(canvas._points[closest].x-mouseX))closest=i});const p=canvas._points[closest];tooltip.style.display="block";tooltip.style.left=(p.x+8)+"px";tooltip.style.top=(p.y-32)+"px";tooltip.textContent=`${trend[closest][0]} · ${trend[closest][1].toFixed(1)} per 100k`});canvas.addEventListener("mouseleave",()=>tooltip.style.display="none");
+    function updateYear(index){activeIndex=Math.max(0,Math.min(trend.length-1,index));document.getElementById("activeYear").textContent=trend[activeIndex][0];document.getElementById("homicideMetric").textContent=trend[activeIndex][1].toFixed(1);drawChart()}document.getElementById("prevYear").addEventListener("click",()=>updateYear(activeIndex-1));document.getElementById("nextYear").addEventListener("click",()=>updateYear(activeIndex+1));window.addEventListener("resize",drawChart);
+    const storyEvidence={
+      partners:{
+        label:"Selected evidence · 2023 UN estimate",
+        title:"Nearly 1 in 3 women face partner or sexual violence",
+        text:"Across a lifetime, an estimated 840 million women have experienced physical or sexual intimate-partner violence or non-partner sexual violence. Stigma and fear mean these estimates still undercount the problem.",
+        bars:[["Lifetime exposure",33,"840M"],["Past-year intimate partner violence",12.5,"316M"]],
+        source:"WHO/UN Violence Against Women Prevalence Estimates, 2023",
+        url:"https://www.who.int/publications/i/item/9789240022256"
+      },
+      children:{
+        label:"Selected evidence · UNICEF 2024 estimate",
+        title:"Six in 10 young children face violent discipline",
+        text:"UNICEF estimates that nearly 400 million children under five regularly endure psychological aggression or physical punishment at home. Around 330 million are physically punished.",
+        bars:[["All violent discipline",60,"400M"],["Physical punishment",50,"330M"]],
+        source:"UNICEF, A Familiar Face: Violence in the lives of children and adolescents",
+        url:"https://www.unicef.org/reports/hidden-in-plain-sight"
+      },
+      slavery:{
+        label:"Selected evidence · 2021 global estimate",
+        title:"50 million people are living in modern slavery",
+        text:"The ILO, IOM and Walk Free estimated 28 million people in forced labour and 22 million in forced marriage on any given day in 2021. Women and children bear a disproportionate share.",
+        bars:[["Forced labour",56,"28M"],["Forced marriage",44,"22M"]],
+        source:"ILO / IOM / Walk Free, Global Estimates of Modern Slavery",
+        url:"https://www.ilo.org/global/topics/forced-labour/publications/WCMS_854733/lang--en/index.htm"
+      }
+    };
+    const strikeWords=["violence.","fear of violence.","homicide.","intimate partner violence.","forced labour & marriage."];
+    const strikeElement=document.getElementById("strikeWord");
+    const strikeText=document.getElementById("strikeText");
+    let strikeWordIndex=0;
+    function runStrikeAnimation(){
+      strikeElement.classList.remove("replacing","struck");
+      void strikeElement.offsetWidth;
+      strikeElement.classList.add("struck");
+      setTimeout(()=>{
+        strikeText.style.opacity="0";
+        setTimeout(()=>{
+        strikeWordIndex=(strikeWordIndex+1)%strikeWords.length;
+        strikeText.textContent=strikeWords[strikeWordIndex];
+        strikeElement.classList.remove("struck");
+        void strikeElement.offsetWidth;
+        strikeText.style.opacity="";
+        strikeElement.classList.add("replacing");
+        setTimeout(()=>strikeElement.classList.remove("replacing"),350);
+        setTimeout(runStrikeAnimation,2300);
+        },180);
+      },760);
+    }
+    setTimeout(runStrikeAnimation,1800);
+
+    function selectStory(key){
+      const item=storyEvidence[key];
+      document.querySelectorAll(".story-card").forEach(card=>{
+        const active=card.dataset.story===key;
+        card.classList.toggle("active",active);
+        card.setAttribute("aria-pressed",active?"true":"false");
+      });
+      document.getElementById("evidenceDetail").innerHTML=`
+        <div class="evidence-detail-main"><span class="mono">${item.label}</span><h3>${item.title}</h3><p>${item.text}</p></div>
+        <div class="evidence-bars">
+          ${item.bars.map(([label,width,value])=>`<div class="evidence-bar"><span>${label}</span><div class="bar-track"><div class="bar-fill" style="width:${width}%"></div></div><strong>${value}</strong></div>`).join("")}
+          <div class="evidence-source">Source: <a href="${item.url}" target="_blank" rel="noopener">${item.source}</a></div>
+        </div>`;
+    }
+    document.querySelectorAll(".story-card").forEach(card=>{
+      card.addEventListener("click",()=>selectStory(card.dataset.story));
+      card.addEventListener("keydown",event=>{
+        if(event.key==="Enter"||event.key===" "){event.preventDefault();selectStory(card.dataset.story)}
+      });
+    });
+    Promise.all([fetchWorldBank(),fetchUN(),fetchACLED()]).then(()=>{activeIndex=trend.length-1;updateYear(activeIndex);const first=trend[0][1],latest=trend.at(-1)[1],change=((latest-first)/first)*100;document.getElementById("trendMetric").textContent=`${change<=0?"":"+"}${change.toFixed(1)}%`;document.getElementById("trendNote").textContent=change<=0?"fall since "+trend[0][0]:"rise since "+trend[0][0]});
+  </script>
+</body>
+</html>
