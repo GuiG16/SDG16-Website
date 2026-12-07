@@ -29,6 +29,7 @@
     .chart-legend strong{color:var(--ink)}
     @media(max-width:560px){.chart-legend{flex-wrap:wrap;gap:6px 10px;font-size:11px}}
     .globe-hint{left:67.5%;right:auto;top:auto;bottom:40px;transform:translateX(-50%)}
+    @media(min-width:901px){#globe{bottom:120px}}
     @media(min-width:901px) and (max-width:1300px){.globe-hint{left:56%}}
     .hero h1 .strike-line{left:0;top:0;width:100%;height:100%;background:none;box-shadow:none;transform:none;transition:none;overflow:hidden}
     .hero h1 .strike-word.struck .strike-line{left:0;top:0;width:100%;height:100%;transition:none}
@@ -43,6 +44,62 @@
     @keyframes phraseFadeOut{to{opacity:0;transform:translateY(-5px)}}
     .hero h1 .strike-word.struck #strikeText{text-decoration:none;opacity:1}
     @media(max-width:900px){.hero-copy::before,.hero-side-copy{display:none}}
+    html{scroll-padding-top:90px}
+    body{font-size:17px}
+    .nav{position:fixed;background:rgba(7,24,39,.94);backdrop-filter:blur(12px);box-shadow:0 6px 24px rgba(0,0,0,.14)}
+    .brand-mark{font-size:12px}
+    .brand-name,.nav-links a{font-size:14px}
+    .eyebrow,.metric-label,.chart-legend,.footer-links a{font-size:13px}
+    .hero-detail,.hero-side-copy p,.globe-card p,.source-links a,.metric-note,.evidence-bar,footer p,.action-item .number{font-size:12px}
+    .hero-detail{color:rgba(255,255,255,.75)}
+    .globe-hint,.hero-side-copy .mono,.source-strip strong,.source,.evidence-detail-main .mono,.api-status{font-size:10px}
+    .globe-card .mono,.chart-tooltip,.story-index,.story-stat small,.evidence-source{font-size:11px}
+    .section-kicker{font-size:12px}
+    .target-note{font-size:15px}
+    .story-card p,.evidence-detail-main p{font-size:14px}
+    .globe-card p,.story-card p,.evidence-detail-main p{color:rgba(255,255,255,.76)}
+    .evidence-source,footer p{color:rgba(255,255,255,.68)}
+    .section-intro,.action-copy p,.chart-legend{color:#394852}
+    .metric-label,.metric-note,.source{color:#4f5b64}
+    .story-card{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+    .story-card:hover,.story-card:focus-visible{transform:translateY(-6px);border-color:#71d8e6;box-shadow:0 14px 32px rgba(0,0,0,.24)}
+    .story-card.active{transform:translateY(-3px)}
+    .story-card.active:hover,.story-card.active:focus-visible{transform:translateY(-7px)}
+    .story-card:active{transform:translateY(-1px) scale(.995)}
+    .story-card::after{content:"Explore topic";position:absolute;z-index:2;top:14px;right:14px;padding:7px 10px;border:1px solid rgba(113,216,230,.45);background:rgba(2,18,31,.88);color:#b9edf4;font-family:"DM Mono";font-size:11px;letter-spacing:.04em;opacity:0;transform:translateY(-4px);transition:opacity .2s ease,transform .2s ease}
+    .story-card:hover::after,.story-card:focus-visible::after{opacity:1;transform:translateY(0)}
+    .story-card.active::after{content:"Selected";opacity:1;transform:translateY(0)}
+    .story-visual svg{transform-origin:center;transition:transform .35s ease,filter .35s ease}
+    .story-card:hover .story-visual svg,.story-card:focus-visible .story-visual svg{transform:scale(1.08);filter:drop-shadow(0 0 12px rgba(103,214,233,.28))}
+    .story-stat{transition:transform .25s ease,color .25s ease}
+    .story-card:hover .story-stat,.story-card:focus-visible .story-stat{transform:translateX(4px);color:#ffd0bc}
+    .story-visual{perspective:650px;perspective-origin:center}
+    .story-visual::after{content:"";position:absolute;z-index:0;left:32%;right:32%;bottom:17px;height:12px;border-radius:50%;background:radial-gradient(ellipse,rgba(0,0,0,.45),transparent 72%);filter:blur(5px);animation:storyGroundShadow 5s ease-in-out infinite}
+    .story-visual svg{position:relative;z-index:1;transform-style:preserve-3d;animation:storyArtFloat 5s ease-in-out infinite}
+    .story-visual svg>g:first-child{filter:drop-shadow(0 4px 4px rgba(0,0,0,.2))}
+    .story-visual svg>g:last-child{transform-box:fill-box;transform-origin:center;filter:drop-shadow(0 7px 5px rgba(0,0,0,.3));animation:storyAccentFloat 3.2s ease-in-out infinite}
+    .story-card:nth-child(2) .story-visual svg{animation-delay:-1.7s}
+    .story-card:nth-child(3) .story-visual svg{animation-delay:-3.2s}
+    .story-card:nth-child(2) .story-visual svg>g:last-child{animation-delay:-1s}
+    .story-card:nth-child(3) .story-visual svg>g:last-child{animation-delay:-2s}
+    .story-card:hover .story-visual svg,.story-card:focus-visible .story-visual svg{animation:storyArtHover .55s ease both}
+    .story-heart,.story-child,.story-chain-left,.story-chain-right{transform-box:fill-box;transform-origin:center}
+    .story-heart{animation:storyHeartBeat 2.8s ease-in-out infinite}
+    .story-child{animation:storyChildMotion 3.6s ease-in-out infinite}
+    .story-chain-left{animation:storyChainLeft 4.2s ease-in-out infinite}
+    .story-chain-right{animation:storyChainRight 4.2s ease-in-out infinite}
+    @keyframes storyArtFloat{0%,100%{transform:rotateX(8deg) rotateY(-12deg) translateY(0) scale(.97)}50%{transform:rotateX(-7deg) rotateY(12deg) translateY(-7px) scale(1.03)}}
+    @keyframes storyArtHover{from{transform:rotateX(0) rotateY(0) translateY(0) scale(1)}to{transform:rotateX(12deg) rotateY(-14deg) translateY(-8px) scale(1.1)}}
+    @keyframes storyAccentFloat{0%,100%{transform:translateY(0) scale(1);opacity:.9}50%{transform:translateY(-5px) scale(1.08);opacity:1}}
+    @keyframes storyGroundShadow{0%,100%{transform:scaleX(.78);opacity:.25}50%{transform:scaleX(1.08);opacity:.5}}
+    @keyframes storyHeartBeat{0%,42%,100%{transform:scale(1)}48%,58%{transform:scale(1.14)}}
+    @keyframes storyChildMotion{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-2px) scale(1.025)}}
+    @keyframes storyChainLeft{0%,35%,100%{transform:translateX(0) rotate(0)}60%,82%{transform:translateX(-5px) rotate(-2deg)}}
+    @keyframes storyChainRight{0%,35%,100%{transform:translateX(0) rotate(0)}60%,82%{transform:translateX(5px) rotate(2deg)}}
+    .evidence-detail-main,.evidence-bars{animation:evidenceReveal .35s ease both}
+    @keyframes evidenceReveal{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+    @media(prefers-reduced-motion:reduce){.story-card,.story-card::after,.story-visual::after,.story-visual svg,.story-visual svg>g:last-child,.story-heart,.story-child,.story-chain-left,.story-chain-right,.story-stat,.evidence-detail-main,.evidence-bars{animation:none;transition:none}.story-card:hover .story-visual svg,.story-card:focus-visible .story-visual svg{animation:none}.story-card:hover,.story-card:focus-visible,.story-card.active,.story-card.active:hover,.story-card:active{transform:none}}
+    @media(max-width:560px){html{scroll-padding-top:78px}}
   </style>
 </head>
 <body>
@@ -87,15 +144,15 @@
       <div class="section-head"><div><div class="section-kicker">02 / Hidden & ignored violence</div><h2>Many victims never<br>appear in a statistic.</h2></div><p class="section-intro">Violence is often least visible closest to home. Stigma, fear and weak reporting systems keep domestic, sexual and childhood violence out of official totals.</p></div>
       <div class="story-grid">
         <article class="story-card active" tabindex="0" role="button" aria-pressed="true" data-story="partners">
-          <div class="story-visual"><svg viewBox="0 0 400 190" role="img" aria-label="Domestic violence shield"><g fill="none" stroke="#67d6e9" opacity=".28"><path d="M200 28L255 48V92C255 130 229 158 200 170C171 158 145 130 145 92V48Z"/><circle cx="200" cy="95" r="27"/></g><g fill="#ef6a3a"><circle cx="200" cy="95" r="7"/><circle cx="200" cy="95" r="16" fill="none" stroke="#ef6a3a" stroke-width="2" opacity=".5"/></g></svg></div>
+          <div class="story-visual"><svg viewBox="0 0 400 190" role="img" aria-label="A safe home and heart inside a protective shield"><g class="story-outline" fill="none" stroke="#67d6e9" stroke-width="2.5" opacity=".45"><path d="M200 24L260 46V91C260 129 235 157 200 171C165 157 140 129 140 91V46Z"/><path d="M157 92L200 59L243 92V140H157Z"/><path d="M190 140V116H210V140"/></g><g class="story-accent" fill="#ef6a3a"><path class="story-heart" d="M200 108C190 100 183 94 183 87C183 78 194 75 200 84C206 75 217 78 217 87C217 94 210 100 200 108Z"/></g></svg></div>
           <div class="story-body"><div class="story-index">16.1.3 · At home</div><h3>Intimate partner violence</h3><p>A woman's partner should be a source of safety, yet violence by an intimate partner remains widespread across every region.</p><span class="story-stat">840M<small>WOMEN & GIRLS EXPERIENCE LIFETIME VIOLENCE</small></span></div>
         </article>
         <article class="story-card" tabindex="0" role="button" aria-pressed="false" data-story="children">
-          <div class="story-visual"><svg viewBox="0 0 400 190" role="img" aria-label="Child protection"><g fill="#67d6e9" opacity=".18"><circle cx="200" cy="78" r="26"/><path d="M155 170C155 118 173 103 200 103C227 103 245 118 245 170Z"/></g><g fill="#ef6a3a"><circle cx="200" cy="78" r="5"/><path d="M180 170V126M220 170V126" stroke="#ef6a3a" stroke-width="4"/></g></svg></div>
+          <div class="story-visual"><svg viewBox="0 0 400 190" role="img" aria-label="A child held safely inside a protective shield"><g class="story-outline" fill="none" stroke="#67d6e9" stroke-width="2.5" opacity=".45"><path d="M200 24L260 46V91C260 129 235 157 200 171C165 157 140 129 140 91V46Z"/></g><g class="story-accent" fill="#ef6a3a"><g class="story-child"><circle cx="200" cy="69" r="13"/><path d="M170 145C172 111 184 96 200 96C216 96 228 111 230 145Z"/></g><path class="story-heart" d="M200 129C196 126 193 123 193 120C193 116 198 115 200 119C202 115 207 116 207 120C207 123 204 126 200 129Z" fill="#67d6e9"/></g></svg></div>
           <div class="story-body"><div class="story-index">16.2.1 · Childhood</div><h3>Violent discipline</h3><p>Violence is often normalised as discipline. Children can experience fear and harm in the place meant to protect them.</p><span class="story-stat">400M<small>CHILDREN UNDER 5 FACE REGULAR VIOLENT DISCIPLINE</small></span></div>
         </article>
         <article class="story-card" tabindex="0" role="button" aria-pressed="false" data-story="slavery">
-          <div class="story-visual"><svg viewBox="0 0 400 190" role="img" aria-label="Modern slavery"><g fill="none" stroke="#67d6e9" opacity=".28"><circle cx="200" cy="68" r="24"/><path d="M158 166V118C158 96 177 88 200 88C223 88 242 96 242 118V166"/><path d="M180 110V166M220 110V166"/></g><g fill="#ef6a3a"><circle cx="200" cy="68" r="5"/><rect x="177" y="112" width="46" height="7" rx="3"/></g></svg></div>
+          <div class="story-visual"><svg viewBox="0 0 400 190" role="img" aria-label="A broken chain opening to represent freedom from forced labour and marriage"><g class="story-outline" fill="none" stroke="#67d6e9" stroke-width="5" opacity=".52"><g class="story-chain-left"><rect x="119" y="77" width="92" height="36" rx="18" transform="rotate(-35 165 95)"/></g><g class="story-chain-right"><rect x="189" y="77" width="92" height="36" rx="18" transform="rotate(-35 235 95)"/></g></g><g class="story-accent" fill="none" stroke="#ef6a3a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M197 62L187 82L201 87L190 107"/><path d="M186 53L182 45M207 52L211 43M214 68L223 64"/></g></svg></div>
           <div class="story-body"><div class="story-index">16.2.2 · Exploitation</div><h3>Forced labour & marriage</h3><p>Coercion, deception and abuse of power leave people unable to refuse or leave exploitative situations.</p><span class="story-stat">50M<small>PEOPLE LIVING IN MODERN SLAVERY</small></span></div>
         </article>
       </div>
@@ -128,7 +185,7 @@
       {title:"Fear of violence",text:"Harassment and insecurity shape daily movement.",country:"South Africa",code:"ZAF"},
       {title:"Intentional homicide",text:"Fatal interpersonal violence in public records.",country:"Brazil",code:"BRA"}
     ];
-    const hotspots=[];
+    const hotspots=[];let selectedHotspotCode="AFG";
     const fallbackLocations={
       COL:[4.57,-74.29],AFG:[33.94,67.71],NGA:[9.08,8.68],ZAF:[-30.56,22.93],BRA:[-14.24,-51.93]
     };
@@ -137,13 +194,15 @@
       return new THREE.Vector3(-r*Math.sin(phi)*Math.cos(theta),r*Math.cos(phi),r*Math.sin(phi)*Math.sin(theta));
     };
     function placeIndicators(locations){
-      indicators.forEach((item,i)=>{
+      indicators.forEach(item=>{
         const apiLocation=locations[item.code];
         const location=apiLocation && apiLocation.lat!=null
           ? [apiLocation.lat,apiLocation.lon]
           : (fallbackLocations[item.code]||[0,0]);
         const position=latLonToVector(location[0],location[1]);
-        const hotspot=new THREE.Mesh(new THREE.SphereGeometry(i===1?.09:.055,16,16),new THREE.MeshBasicMaterial({color:i===1?0xef6a3a:0xffa16f}));
+        const selected=item.code===selectedHotspotCode;
+        const hotspot=new THREE.Mesh(new THREE.SphereGeometry(.055,16,16),new THREE.MeshBasicMaterial({color:selected?0xef6a3a:0xffa16f,transparent:true,opacity:selected?1:.55}));
+        hotspot.scale.setScalar(selected?1.35:1);
         hotspot.position.copy(position);hotspot.userData={...item,country:item.country,location,apiLocation};hotspots.push(hotspot);group.add(hotspot);
       });
     }
@@ -172,64 +231,58 @@
 
     async function loadGlobeData(){
       try{
-        const [countryResponse,worldBankResponse,topologyResponse]=await Promise.all([
-          fetch("https://api.worldbank.org/v2/country/COL;AFG;NGA;ZAF;BRA?format=json"),
-          fetch("https://api.worldbank.org/v2/country/COL;AFG;NGA;ZAF;BRA/indicator/VC.IHR.PSRC.P5?format=json&per_page=100&date=2015:2024"),
-          fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json")
+        const fetchJson=async(url,source)=>{
+          try{
+            const response=await fetch(url);
+            if(!response.ok)throw new Error(`${source} request failed (${response.status})`);
+            return await response.json();
+          }catch(error){
+            console.warn(`${source} unavailable.`,error);
+            return null;
+          }
+        };
+        const [countryData,worldBankData]=await Promise.all([
+          fetchJson("https://api.worldbank.org/v2/country/COL;AFG;NGA;ZAF;BRA?format=json","Country location data"),
+          fetchJson("https://api.worldbank.org/v2/country/COL;AFG;NGA;ZAF;BRA/indicator/VC.IHR.PSRC.P5?format=json&per_page=100&date=2015:2024","Country homicide data")
         ]);
         const locations={};
-        if(countryResponse.ok){
-          const countries=await countryResponse.json();
-          if(Array.isArray(countries)&&Array.isArray(countries[1])){
-            const iso3ByIso2={CO:"COL",AF:"AFG",NG:"NGA",ZA:"ZAF",BR:"BRA"};
-            countries[1].forEach(country=>{
-              const lat=Number(country.latitude),lon=Number(country.longitude);
-              const code=iso3ByIso2[country.iso2Code]||country.id;
-              locations[code]={lat:lat,lon:lon,name:country.name,capital:country.capitalCity};
-            });
-          }
+        if(Array.isArray(countryData)&&Array.isArray(countryData[1])){
+          const iso3ByIso2={CO:"COL",AF:"AFG",NG:"NGA",ZA:"ZAF",BR:"BRA"};
+          countryData[1].forEach(country=>{
+            const lat=Number(country.latitude),lon=Number(country.longitude);
+            const code=iso3ByIso2[country.iso2Code]||country.id;
+            locations[code]={lat:lat,lon:lon,name:country.name,capital:country.capitalCity};
+          });
         }
-        if(worldBankResponse.ok){
-          const worldBank=await worldBankResponse.json();
-          if(Array.isArray(worldBank)&&Array.isArray(worldBank[1])){
-            worldBank[1].filter(row=>row.value!==null).forEach(row=>{
-              const code=row.countryiso3code;
-              if(locations[code])locations[code].homicide=row.value;
-              else locations[code]={homicide:row.value};
-            });
-          }
+        if(Array.isArray(worldBankData)&&Array.isArray(worldBankData[1])){
+          worldBankData[1].filter(row=>row.value!==null).forEach(row=>{
+            const code=row.countryiso3code;
+            if(locations[code])locations[code].homicide=row.value;
+            else locations[code]={homicide:row.value};
+          });
         }
         hotspots.forEach(hotspot=>group.remove(hotspot));
         hotspots.length=0;
         placeIndicators(locations);
 
-        if(topologyResponse.ok){
-          const topology=await topologyResponse.json();
+        const topology=await fetchJson("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json","Globe outline data");
+        if(topology){
           const countries=topojsonFeature(topology,topology.objects.countries);
-          const outlineMaterial=new THREE.LineBasicMaterial({color:0x67d6e9,transparent:true,opacity:.48});
-          const selectedCountryIds=["004","170","566","710","076"];
-          const drawRing=ring=>{
-            const points=ring.map(([lon,lat])=>latLonToVector(lat,lon,2.075));
-            const geometry=new THREE.BufferGeometry().setFromPoints(points);
-            group.add(new THREE.Line(geometry,outlineMaterial));
-          };
+          const outlineMaterial=new THREE.LineBasicMaterial({color:0x67d6e9,transparent:true,opacity:.58});
           countries.features.forEach(country=>{
             const geometry=country.geometry;
             if(!geometry)return;
-            const ringMaterial=selectedCountryIds.includes(String(country.id).padStart(3,"0"))
-              ? new THREE.LineBasicMaterial({color:0xef9b78,transparent:true,opacity:.95})
-              : outlineMaterial;
-            const drawHighlightedRing=ring=>{
+            const drawRing=ring=>{
               const points=ring.map(([lon,lat])=>latLonToVector(lat,lon,2.082));
               const geometry=new THREE.BufferGeometry().setFromPoints(points);
-              group.add(new THREE.Line(geometry,ringMaterial));
+              group.add(new THREE.Line(geometry,outlineMaterial));
             };
-            if(geometry.type==="Polygon")geometry.coordinates.forEach(drawHighlightedRing);
-            if(geometry.type==="MultiPolygon")geometry.coordinates.forEach(polygon=>polygon.forEach(drawHighlightedRing));
+            if(geometry.type==="Polygon")geometry.coordinates.forEach(drawRing);
+            if(geometry.type==="MultiPolygon")geometry.coordinates.forEach(polygon=>polygon.forEach(drawRing));
           });
         }
       }catch(error){
-        console.warn("Globe API data unavailable; using representative locations.",error);
+        console.warn("Unable to apply some globe data; retaining available indicators.",error);
       }
     }
     scene.add(new THREE.AmbientLight(0x9dcfe4,1.4));const key=new THREE.DirectionalLight(0xffffff,2.2);key.position.set(4,5,5);scene.add(key);
@@ -242,7 +295,6 @@
       mouse.x=x;mouse.y=y;
       raycaster.setFromCamera(mouse,camera);
       const hovered=raycaster.intersectObjects(hotspots,false)[0];
-      hotspots.forEach(hotspot=>hotspot.scale.setScalar(hotspot===hovered?.object?1.35:1));
       globe.style.cursor=hovered?"pointer":"grab";
     });
     globe.addEventListener("pointerup",()=>{dragging=false});
@@ -254,16 +306,20 @@
       raycaster.setFromCamera(mouse,camera);const hit=raycaster.intersectObjects(hotspots,false)[0];
       if(hit){
         const item=hit.object.userData,card=document.getElementById("globeCard");
+        selectedHotspotCode=item.code;
+        hotspots.forEach(hotspot=>{
+          const selected=hotspot.userData.code===selectedHotspotCode;
+          hotspot.material.color.setHex(selected?0xef6a3a:0xffa16f);
+          hotspot.material.opacity=selected?1:.55;
+        });
         const lat=`${Math.abs(item.location[0]).toFixed(2)}°${item.location[0]>=0?"N":"S"}`;
         const lon=`${Math.abs(item.location[1]).toFixed(2)}°${item.location[1]>=0?"E":"W"}`;
         const homicide=item.apiLocation?.homicide!=null?` · ${Number(item.apiLocation.homicide).toFixed(1)} homicides/100k`:"";
         const capital=item.apiLocation?.capital?` · ${item.apiLocation.capital}`:"";
         card.innerHTML=`<span class="mono">${item.country}${capital} · ${lat}, ${lon}${homicide}</span><strong>${item.title}</strong><p>${item.text}</p>`;
-        hit.object.scale.setScalar(1.8);
-        setTimeout(()=>hit.object.scale.setScalar(1),700);
       }
     });
-    function resizeGlobe(){const rect=globe.getBoundingClientRect();renderer.setSize(rect.width,rect.height,false);camera.aspect=rect.width/rect.height;camera.updateProjectionMatrix()}function animateGlobe(){const time=performance.now()*0.001;requestAnimationFrame(animateGlobe);if(autoRotate&&!dragging)group.rotation.y+=.0022;group.rotation.x+=(pointerY-group.rotation.x)*.018;group.rotation.y+=(pointerX*.004);hotspots.forEach((hotspot,i)=>{const base=hotspot.scale.x>1.2?1.35:1;const pulse=1+Math.sin(time*2+i)*.10;hotspot.scale.setScalar(base*pulse)});dotGeometry.attributes.position.needsUpdate=true;renderer.render(scene,camera)}resizeGlobe();animateGlobe();loadGlobeData();window.addEventListener("resize",resizeGlobe);
+    function resizeGlobe(){const rect=globe.getBoundingClientRect();renderer.setSize(rect.width,rect.height,false);camera.aspect=rect.width/rect.height;camera.updateProjectionMatrix()}function animateGlobe(){const time=performance.now()*0.001;requestAnimationFrame(animateGlobe);if(autoRotate&&!dragging)group.rotation.y+=.0022;group.rotation.x+=(pointerY-group.rotation.x)*.018;group.rotation.y+=(pointerX*.004);hotspots.forEach(hotspot=>{const selected=hotspot.userData.code===selectedHotspotCode,pulse=selected?1+Math.sin(time*2)*.08:1;hotspot.scale.setScalar(selected?1.35*pulse:1)});dotGeometry.attributes.position.needsUpdate=true;renderer.render(scene,camera)}resizeGlobe();animateGlobe();loadGlobeData();window.addEventListener("resize",resizeGlobe);
     let trend=[[2015,5.9],[2016,6],[2017,5.9],[2018,5.7],[2019,5.4],[2020,5.3],[2021,5.5],[2022,5.3],[2023,5.2]],activeIndex=trend.length-1;
     async function fetchWorldBank(){
       const globalUrl="https://api.worldbank.org/v2/country/WLD/indicator/VC.IHR.PSRC.P5?format=json&per_page=100&date=2015:2024";
